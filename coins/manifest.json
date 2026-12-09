@@ -73,5 +73,15 @@
   "symbol": "ADA",
   "name": "cardano",
   "file": "coins/ada.png"
+ },
+ {
+  "symbol": "KES",
+  "name": "Kenyan Shilling",
+  "file": "coins/kes.png"
+ },
+ {
+  "symbol": "GHS",
+  "name": "Ghanaian Cedi",
+  "file": "coins/ghs.png"
  }
 ]

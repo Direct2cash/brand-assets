@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generatedAt": "2026-11-22T13:54:39.934Z",
+ "generatedAt": "2026-12-09T13:03:21.600Z",
  "namespaces": {
   "banks": "banks/ng",
   "bills": "bills",
@@ -1054,6 +1054,14 @@
   "ada": {
    "name": "cardano",
    "path": "coins/ada.png"
+  },
+  "kes": {
+   "name": "Kenyan Shilling",
+   "path": "coins/kes.png"
+  },
+  "ghs": {
+   "name": "Ghanaian Cedi",
+   "path": "coins/ghs.png"
   }
  },
  "giftcards": {
